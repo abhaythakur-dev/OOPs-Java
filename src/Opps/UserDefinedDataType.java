@@ -26,4 +26,7 @@ public class UserDefinedDataType {
         s3.cgpa = 9.5;
         System.out.println(s3.name+" "+s3.rno+" "+s3.cgpa);
     }
+
+    public static class Polymorphism {
+    }
 }
