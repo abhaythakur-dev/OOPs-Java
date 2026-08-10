@@ -1,5 +1,3 @@
-package Opps;
-
 public class UserDefinedDataType {
     public static class Student{  // khud ka data type create kar liya
         String name; // Class

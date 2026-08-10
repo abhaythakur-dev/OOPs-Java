@@ -1,5 +1,3 @@
-package Opps;
-
 public class DataType {
     public static class Car{
         String name;

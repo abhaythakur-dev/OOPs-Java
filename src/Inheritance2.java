@@ -1,5 +1,3 @@
-package Opps;
-
 //class Vehicle{
 //    int wheels ;
 //    int speed;

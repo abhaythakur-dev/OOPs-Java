@@ -1,5 +1,3 @@
-package Opps;
-
 class Pokemon {
 
     int power;
@@ -9,9 +7,11 @@ class Pokemon {
         this.power = power;
         this.type = type;
     }
-    Pokemon(){
+
+    Pokemon() {
 
     }
+
     int getPower() {
         return power;
     }
@@ -20,19 +20,23 @@ class Pokemon {
         System.out.println(this.power + " " + this.type);
     }
 }
-class StrongPokemon extends Pokemon{  // child class
+
+class StrongPokemon extends Pokemon {  // child class
     int speed;
     String ability;
 }
-class LegendaryPokemon extends Pokemon{  // child class
+
+class LegendaryPokemon extends Pokemon {  // child class
 
     String ability;
 }
-class GodPokemon extends LegendaryPokemon{
+
+class GodPokemon extends LegendaryPokemon {
     char tag;
 }
+
 public class Inheritance {
-    public static void main(String[]args) {
+    public static void main(String[] args) {
         LegendaryPokemon mewtwo = new LegendaryPokemon();
         mewtwo.ability = "Pressure";
         Pokemon pikachu = new Pokemon();

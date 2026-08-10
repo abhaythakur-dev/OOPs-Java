@@ -1,11 +1,3 @@
-package Opps;
-
-import java.sql.Struct;
-
-import java.sql.Struct;
-
-
-
 public class Constructor {
     public static class Car {
 

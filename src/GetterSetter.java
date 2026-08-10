@@ -1,5 +1,3 @@
-package Opps;
-
 class Student {
 
     String name;

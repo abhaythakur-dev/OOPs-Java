@@ -1,4 +1,3 @@
-package Opps;
 class Students{
     String name;  // Null
     private int rno = 75;
